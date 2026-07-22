@@ -24,7 +24,7 @@ services:
     networks:
       - local-network
   kafka:
-    image: bitnami/kafka:4.0
+    image: soldevelo/kafka:4.0
     ports:
       - 9092:9092
     environment:
